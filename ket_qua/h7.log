@@ -1,0 +1,19 @@
+ti le co nhan trong mau, theo loai SP: {False: 0.282, True: 0.775}
+chung_chung theo (SP mua gia, co nhan): {(False, False): 0.117, (False, True): 0.161, (True, False): 0.103, (True, True): 0.04}
+AUC SP, tat ca chung_chung 0.801 [0.773;0.826] n=1000
+AUC SP, tat ca bi_co 0.797 [0.772;0.826] n=1000
+AUC SP, chi review KHONG nhan chung_chung 0.571 [0.525;0.611] n=759
+AUC SP, chi review KHONG nhan bi_co 0.443 [0.395;0.492] n=759
+AUC ti le ngan (<=8 tu, tieng Anh) 1000 SP mau A, 40 review da lay 0.822 [0.796;0.848] n=1000
+AUC ti le ngan (<=8 tu, tieng Anh) cung 1000 SP, TOAN BO review 0.761 [0.733;0.793] n=1000
+AUC ti le ngan (<=8 tu, tieng Anh) toan bo, bo review co nhan 0.551 [0.513;0.587] n=994
+AUC ti le ngan (<=8 tu, tieng Anh) cung SP, 40 review NGAU NHIEN 0.734 [0.703;0.766] n=1000
+AUC ti le ngan (<=8 tu, tieng Anh) tat ca SP >=20 0.750 [0.731;0.769] n=2430
+review/SP toan bo: {False: 83.5, True: 76.0}
+SP mua gia co ngay bat dau: 485
+SP raw co 2 nhan:         sp   gia  that
+g                     
+False  190   231  2379
+True    86  1634  1213
+cap 39628 trong mau A 110
+fake=0 dem: {nan: 301453, 0.0: 58143, 1.0: 22138} {nan: 301453, 0.0: 69479, 1.0: 10802}

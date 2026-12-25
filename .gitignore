@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+ket_qua_du_doan/
+# tai tu Releases
+goi_ket_hop/mo_hinh/text_visobert/model.safetensors

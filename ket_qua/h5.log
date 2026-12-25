@@ -1,0 +1,19 @@
+test co nhan 1622 | SP mua gia: gia 976 that 54 | SP khong: gia 14 that 578
+chi_so_sao       AUC tong 0.600 | AUC trong cung SP 0.394 (n=192)
+bang_tay         AUC tong 0.604 | AUC trong cung SP 0.507 (n=192)
+chenh_san_pham   AUC tong 0.612 | AUC trong cung SP 0.566 (n=192)
+LR               AUC tong 0.913 | AUC trong cung SP 0.641 (n=192)
+XGBoost          AUC tong 0.899 | AUC trong cung SP 0.576 (n=192)
+LightGBM         AUC tong 0.892 | AUC trong cung SP 0.628 (n=192)
+RandomForest     AUC tong 0.911 | AUC trong cung SP 0.613 (n=192)
+ExtraTrees       AUC tong 0.910 | AUC trong cung SP 0.582 (n=192)
+HistGB           AUC tong 0.892 | AUC trong cung SP 0.621 (n=192)
+MLP              AUC tong 0.917 | AUC trong cung SP 0.679 (n=192)
+SVM              AUC tong 0.918 | AUC trong cung SP 0.645 (n=192)
+KNN              AUC tong 0.894 | AUC trong cung SP 0.587 (n=192)
+NaiveBayes       AUC tong 0.822 | AUC trong cung SP 0.513 (n=192)
+bo_comment       AUC tong 0.913 | AUC trong cung SP 0.617 (n=192)
+bo_hoat_dong     AUC tong 0.889 | AUC trong cung SP 0.606 (n=192)
+bo_san_pham      AUC tong 0.816 | AUC trong cung SP 0.613 (n=192)
+chi dung nhan SP (biet SP co mua gia khong): AUC 0.950
+XONG 0

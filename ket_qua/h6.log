@@ -1,0 +1,39 @@
+LR 0.01 0.9437
+LR 0.1 0.9458
+LR 1 0.9462
+LR 10 0.9463
+trong so: [('ti_le_co', np.float64(-1.9)), ('chenh', np.float64(-1.6)), ('ti_le_chung_chung', np.float64(-1.57)), ('xh_T_promoter', np.float64(-0.66)), ('log_so_comment', np.float64(-0.59)), ('rating', np.float64(0.56)), ('ci_thap', np.float64(0.46)), ('xh_T_demoter', np.float64(-0.43)), ('xh_T_burst', np.float64(-0.35)), ('xh_T_unverified', np.float64(-0.3)), ('missingindicator_xh_T_demoter', np.float64(-0.27)), ('missingindicator_xh_T_promoter', np.float64(-0.27)), ('sp_bung_no_tk_moi', np.float64(0.25)), ('cau_ket', np.float64(0.24))]
+AUC don le test (tong): [('ti_le_chung_chung', 0.166), ('ti_le_co', 0.211), ('log_so_review', 0.332), ('ci_thap', 0.66), ('chua_du', 0.655), ('xh_T_promoter', 0.35), ('chenh', 0.612), ('rating', 0.6), ('xh_T_unverified', 0.409), ('xh_T_burst', 0.419), ('chung_chung', 0.432), ('sao_nd', 0.559), ('lech_sao_tuyet_doi', 0.441), ('p_lop_3', 0.45)]
+all: AUC test 0.913 PR 0.936 | cap trong SP 0.684 [0.595;0.780] SP=22 cap=256
+chi log_so_comment: AUC test 0.535 PR 0.652 | cap trong SP 0.500 [0.500;0.500] SP=22 cap=256
+chi san_pham: AUC test 0.879 PR 0.911 | cap trong SP 0.500 [0.500;0.500] SP=22 cap=256
+san_pham bo log_so_comment: AUC test 0.865 PR 0.901 | cap trong SP 0.500 [0.500;0.500] SP=22 cap=256
+all bo log_so_comment: AUC test 0.903 PR 0.927 | cap trong SP 0.684 [0.598;0.780] SP=22 cap=256
+all bo log_so_review: AUC test 0.913 PR 0.936 | cap trong SP 0.691 [0.605;0.787] SP=22 cap=256
+chi hoat_dong: AUC test 0.752 PR 0.780 | cap trong SP 0.664 [0.567;0.779] SP=22 cap=256
+chi comment: AUC test 0.649 PR 0.707 | cap trong SP 0.602 [0.489;0.702] SP=22 cap=256
+nguoi test da co trong train: 0.401 | nguoi co nhan 5760 review 8523
+AUC test, nguoi moi: 0.923 972
+nguoi mang ca 2 nhan 0
+fake_review_product  y
+False                0    3089
+                     1      77
+True                 0     190
+                     1    5167
+dtype: int64
+so_comment theo nhan SP:        count  mean  std   min   25%   50%   75%   max
+f                                                    
+False  500.0  37.3  5.7  20.0  39.0  40.0  40.0  40.0
+True   500.0  37.2  5.5  20.0  38.0  40.0  40.0  40.0
+SP co ca 2 nhan trong mau (moi phan):        sp    r  that
+phan                
+test   22  192   121
+train  50  645   497
+val    29  350   219
+cot raw ['asin', 'review_id', 'reviewer_id', 'review_title', 'review_text', 'review_rating', 'review_date', 'product_title', 'product_url', 'number_of_helpful', 'number_of_photos', 'photo_thumbnail_urls', 'photo_fullsize_urls', 'asin_url', 'review_url', 'reviewer_url', 'fake_review_campaign_start_date', 'fake_review_product', 'reviewer_classified_fake', 'reviewer_classified_honest', 'reviewer_labeled_fake', 'reviewer_labeled_honest', 'review_is_removed_by_amazon']
+raw nhan: reviewer_labeled_fake     False        True 
+reviewer_labeled_honest   False True   False
+fake_review_product                         
+False                    211396  9539    246
+True                     137398  1263  21892
+raw SP co ca 2 nhan 276 {'f': 1865, 'o': 3592}
